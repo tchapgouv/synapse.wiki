@@ -5,7 +5,7 @@
 - create branch tchap-v1.147.1-workaround-edu-size1
 - cherry-pick tchap commits
 
-Tchap Customization Commit VS PR Upstream :
+### Tchap Customization Commit VS PR Upstream :
 |Tchap Commit| Element Upstream PR|
 | ------------- | ------------- |
 |[copy im.vector.room.access_rules when upgrading](https://github.com/tchapgouv/synapse/commit/3e291552778b7c2420981bd47942ce29e45da89e)|https://github.com/element-hq/synapse/pull/19814|
