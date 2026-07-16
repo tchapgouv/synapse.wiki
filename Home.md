@@ -19,3 +19,4 @@
 |[Increase req body max size, cf](https://github.com/tchapgouv/synapse/commit/778444e30955ff9e814bfb28bea0e66e7f489ec9)|https://github.com/element-hq/synapse/pull/19617|
 |[msc4258 -Add Configuration for Max Search Result](https://github.com/tchapgouv/synapse/pull/11)||
 |[Recreate user profile on account reactivation](https://github.com/tchapgouv/synapse/commit/c05c9dab756df809adf37f6b4e122ad9d61bb256)|https://github.com/element-hq/synapse/pull/19902|
+|[reenable docker build with custom tchap dockerfile](https://github.com/tchapgouv/synapse/commit/0075cd16f9b3df6964fbf668fabbba6e76d648e7)||
