@@ -15,7 +15,7 @@
 |[MAS introspection cache set to 20mn](https://github.com/tchapgouv/synapse/commit/c251b4dec0582d17f24da05713929bd4c23771f6)||
 |[Release artifact for dev](https://github.com/tchapgouv/synapse/commit/7467c4165adc83dd4d84c044ca93190e88e6e4eb)||
 |[activate account expiration with mas](https://github.com/tchapgouv/synapse/commit/bbc1f5135f27ad5dd6e96ff42374c76c2c82ce82)||
-|[:tchap: freeze event breaks Pydantic validation when creating events](https://github.com/tchapgouv/synapse/commit/466e43f4dff070ca6928d85027a775900c6363be)|https://github.com/element-hq/synapse/pull/19547 or https://github.com/element-hq/synapse/pull/19701|
+|[:tchap: freeze event breaks Pydantic validation when creating events](https://github.com/tchapgouv/synapse/commit/466e43f4dff070ca6928d85027a775900c6363be) (not needed anymore, fixed upstream) |https://github.com/element-hq/synapse/pull/19547 or https://github.com/element-hq/synapse/pull/19701|
 |[Increase req body max size, cf](https://github.com/tchapgouv/synapse/commit/778444e30955ff9e814bfb28bea0e66e7f489ec9)|https://github.com/element-hq/synapse/pull/19617|
 |[msc4258 -Add Configuration for Max Search Result](https://github.com/tchapgouv/synapse/pull/11)||
 |[Recreate user profile on account reactivation](https://github.com/tchapgouv/synapse/commit/c05c9dab756df809adf37f6b4e122ad9d61bb256)|https://github.com/element-hq/synapse/pull/19902|
