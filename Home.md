@@ -31,6 +31,9 @@ git cherry-pick <commit sha>
 
 [Custom Tchap docker build](https://github.com/tchapgouv/synapse/commit/68258f83ed1c2ffe020ea7d04d0fd5c708a5c1e2) : `68258f83ed1c2ffe020ea7d04d0fd5c708a5c1e2`
 
+________________________________________
+*Old process*
+
 ### upgrade synapse
 
 - checkout develop_tchap
