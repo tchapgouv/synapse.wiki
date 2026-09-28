@@ -1,3 +1,36 @@
+### Upgrade synapse from upstream
+
+1. From forked repo, fetch upstream tag ref :
+```
+git fetch upstream tag v1.161.0
+```
+2. Create branch in fork based on the upstream tag :
+```
+git switch -c upgrade-tchap-v1.161.0 v1.161.0
+```
+3. Publish the branch to our fork :
+```
+git push -u origin upgrade-tchap-v1.161.0
+```
+4. Cherry-pick Tchap commits (see list below) :
+```
+git cherry-pick <commit sha>
+```
+
+#### Tchap commits
+
+[copy im.vector.room.access_rules when upgrading](https://github.com/tchapgouv/synapse/commit/86f6ce892d2f5ffe17c914301c0b3d9a5ee513a8) : `86f6ce892d2f5ffe17c914301c0b3d9a5ee513a8`
+
+[MSC4258 fed user dir](https://github.com/tchapgouv/synapse/commit/b2b55176ded43ffad883bc1155de406f7175ec30) : `b2b55176ded43ffad883bc1155de406f7175ec30`
+
+[activate account expiration with mas](https://github.com/tchapgouv/synapse/commit/fd804a84a11170111ce0caedeb633724f16daaa7) : `fd804a84a11170111ce0caedeb633724f16daaa7`
+
+[Release artifact for dev](https://github.com/tchapgouv/synapse/commit/3d9aa6a6164947f59ecf4f50914c8f4f49041a0e) : `3d9aa6a6164947f59ecf4f50914c8f4f49041a0e`
+
+[MAS introspection cache set to 20mn](https://github.com/tchapgouv/synapse/commit/b201ccd636f1039b927e43be1f732a6ff126a348) : `b201ccd636f1039b927e43be1f732a6ff126a348`
+
+[Custom Tchap docker build](https://github.com/tchapgouv/synapse/commit/68258f83ed1c2ffe020ea7d04d0fd5c708a5c1e2) : `68258f83ed1c2ffe020ea7d04d0fd5c708a5c1e2`
+
 ### upgrade synapse
 
 - checkout develop_tchap
